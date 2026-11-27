@@ -14,8 +14,8 @@ public class BaseApiTest {
 		
 		RestAssured.requestSpecification=RestAssured
 				.given()
-				.accept(ContentType.JSON) // Response type is JSON
-				.contentType(ContentType.JSON); // Request body type is JSON
+				.accept(ContentType.JSON) // Response type is JSON.
+				.contentType(ContentType.JSON); // Request body type is JSON.
 	
 		/*
 		 * If a test fails (e.g., it receives an unexpected status code), 
